@@ -84,6 +84,34 @@ button {
 }
 
 /* --------------------------------------------------- */
+/* ---------------------- Fonts ---------------------- */
+/* --------------------------------------------------- */
+
+/* 1. Ultra-thick, wide display headers */
+.thick-wide {
+  font-family: "Arial Black", "Helvetica Neue", Gadget, sans-serif;
+  font-weight: 900;
+}
+
+/* 2. Tall, condensed impact headlines */
+.thick-condensed {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 0.1em; /* Prevents letters from touching */
+}
+
+/* 3. Modern, crisp UI heavy text (supports true 800/900 weights) */
+.thick-modern {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 900;
+}
+
+/* --------------------------------------------------- */
 /* ------------------ Mobile First ------------------- */
 /* --------------------------------------------------- */
 
@@ -363,22 +391,30 @@ main {
 .eabcdev-home {
   height: 100%;
   width: 100%;
-  padding-top: var(--ultra-max-spacing);
+  padding-top: calc(var(--ultra-max-spacing) + var(--ultra-max-spacing));
+  padding-bottom: calc(var(--ultra-max-spacing) + var(--ultra-max-spacing));
   background: var(--background-fade-blue-3);
 }
 
-.eabcdev-home-jumbotron {
-  height: 30%;
-  width: 100%;
-  padding-bottom: var(--max-spacing);
-}
-
+.eabcdev-home-jumbotron,
+.eabcdev-home-intro,
 .eabcdev-home-base {
-  height: 70%;
   width: 100%;
   min-width: 250px;
   max-width: 1200px;
   margin: 0 auto;
+}
+
+.eabcdev-home-jumbotron {
+  height: 40%;
+}
+
+.eabcdev-home-intro {
+  height: 20%;
+}
+
+.eabcdev-home-base {
+  height: 40%;
 }
 
 .eabcdev-home-jumbotron-logo {
@@ -396,22 +432,28 @@ main {
   object-fit: contain;
 }
 
-.eabcdev-home-base > h1,
-.eabcdev-home-base > p {
+.eabcdev-home-intro > h1,
+.eabcdev-home-intro > p {
   text-align: center;
   white-space: nowrap;
   display: block;
-  /* text-shadow: var(--text-shadow-main); */
 }
 
-.eabcdev-home-base > h1 {
+.eabcdev-home-intro > h1 {
   padding-top: calc(var(--ultra-max-spacing) + var(--ultra-max-spacing));
   letter-spacing: 0.3em;
   margin-right: -0.3em;
   font-size: var(--font-size-title);
 }
 
-.eabcdev-home-base > p {
+.eabcdev-home-intro > p {
+  font-size: var(--font-size-large);
+}
+
+.eabcdev-home-latest-projects > h1 {
+  text-align: center;
+  white-space: nowrap;
+  display: block;
   font-size: var(--font-size-large);
 }
 

@@ -45,11 +45,13 @@
             <img src="<?php echo esc_url($hero); ?>" alt="eabcdev-logo">
           </div>
         </div>
-        <div class="eabcdev-home-base">
-          <h1>EABCDEV</h1>
+        <div class="eabcdev-home-intro">
+          <h1 class="thick-condensed">EABCDEV</h1>
           <p>Gamer, Rider, Coder.</p>
+        </div>
+        <div class="eabcdev-home-base">
           <article class="eabcdev-home-latest-projects">
-            <h1>My latest projects:</h1>
+            <h1>Latest Projects:</h1>
           </article>
         </div>
       </section>
