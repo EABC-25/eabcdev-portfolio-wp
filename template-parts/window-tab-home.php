@@ -38,21 +38,54 @@
     </h1>
   </div>
   <section class="window-content first-column">
-    <section>
+    <section class="scroll-snapping-container">
       <section class="eabcdev-home">
-        <div class="eabcdev-home-jumbotron">
-          <div class="eabcdev-home-jumbotron-logo">
-            <img src="<?php echo esc_url($hero); ?>" alt="eabcdev-logo">
+        <div class="scroll-section">
+          <div class="eabcdev-home-jumbotron">
+            <div class="eabcdev-home-jumbotron-logo">
+              <img src="<?php echo esc_url($hero); ?>" alt="eabcdev-logo">
+            </div>
           </div>
-        </div>
-        <div class="eabcdev-home-intro">
-          <h1 class="thick-condensed">EABCDEV</h1>
-          <p>Gamer, Rider, Coder.</p>
-        </div>
-        <div class="eabcdev-home-base">
-          <article class="eabcdev-home-latest-projects">
-            <h1>Latest Projects:</h1>
-          </article>
+          <div class="eabcdev-home-intro">
+            <h1 class="thick-condensed">EABCDEV</h1>
+            <p>Gamer, Rider, Coder.</p>
+          </div>
+        </div>        
+        <div class="eabcdev-home-base scroll-section">
+          <section>
+            <article class="eabcdev-home-latest-projects">
+              <h1>Latest Projects:</h1>
+              <ul>
+              <li>
+                <article>
+                  <h1>asdasd</h1>
+                  <div>
+                    <p>asdasd</p>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <h1>asdasd</h1>
+                  <div>
+                    <p>asdasd</p>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <h1>asdasd</h1>
+                  <div>
+                    <p>asdasd</p>
+                  </div>
+                </article>
+              </li>
+              </ul>
+            </article>
+            <article class="eabcdev-home-contact">
+
+            </article>
+          </section>
         </div>
       </section>
     </section>

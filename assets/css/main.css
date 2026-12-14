@@ -286,6 +286,17 @@ main {
   background-color: var(--color-black);
 }
 
+.window-content > .scroll-snapping-container {
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.scroll-section {
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
 /* I ordered the z-index incase domcontentload gives the first rendered columns z-index precedence? usually since third column is the last rendered absolute element, it will always be on top of all its siblings - but in case it fails I have this hardcoded here */
 
 .window-content.first-column {
@@ -389,10 +400,10 @@ main {
 /* ------------------ Eabcdev Home ------------------- */
 /* --------------------------------------------------- */
 .eabcdev-home {
-  height: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 200%;
   width: 100%;
-  padding-top: calc(var(--ultra-max-spacing) + var(--ultra-max-spacing));
-  padding-bottom: calc(var(--ultra-max-spacing) + var(--ultra-max-spacing));
   background: var(--background-fade-blue-3);
 }
 
@@ -401,27 +412,31 @@ main {
 .eabcdev-home-base {
   width: 100%;
   min-width: 250px;
-  max-width: 1200px;
+  max-width: 850px;
   margin: 0 auto;
 }
 
 .eabcdev-home-jumbotron {
-  height: 40%;
+  height: 65%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
 }
 
 .eabcdev-home-intro {
-  height: 20%;
+  height: 35%;
 }
 
 .eabcdev-home-base {
-  height: 40%;
+  height: 100%;
+  padding: var(--ultra-max-spacing);
 }
 
 .eabcdev-home-jumbotron-logo {
-  height: 100%;
-  width: max-content;
+  max-height: 380px;
+  max-width: 380px;
   padding: var(--max-spacing);
-  margin: 0 auto;
   background-color: var(--color-blue-3);
   filter: var(--logo-glow-effect);
   border-radius: 9999px;
@@ -429,6 +444,7 @@ main {
 
 .eabcdev-home-jumbotron-logo img {
   height: 100%;
+  width: 100%;
   object-fit: contain;
 }
 
@@ -450,11 +466,35 @@ main {
   font-size: var(--font-size-large);
 }
 
+.eabcdev-home-base > section {
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-main);
+}
+
+.eabcdev-home-latest-projects {
+  height: 50%;
+  padding: var(--max-spacing);
+}
+
 .eabcdev-home-latest-projects > h1 {
   text-align: center;
   white-space: nowrap;
   display: block;
   font-size: var(--font-size-large);
+  padding-bottom: var(--med-spacing);
+}
+
+.eabcdev-home-latest-projects > ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--max-spacing);
+}
+
+.eabcdev-home-latest-projects > ul > li {
+  width: 100%;
+  height: max-content;
+  background-color: var(--color-gray);
 }
 
 /* --------------------------------------------------- */
