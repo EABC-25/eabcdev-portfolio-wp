@@ -52,38 +52,30 @@
           </div>
         </div>        
         <div class="eabcdev-home-base scroll-section">
-          <section>
+          <section class="base-section">
+            <h1 class="eabcdev-home-base-header">Latest Projects:</h1>
             <article class="eabcdev-home-latest-projects">
-              <h1>Latest Projects:</h1>
-              <ul>
-              <li>
-                <article>
+              <ul class="limited-items-container">
+                <?php foreach($latest_projects as $project) : ?>
+                <li>
                   <h1>asdasd</h1>
-                  <div>
+                  <div
+                    style="
+                    background-image: 
+                      linear-gradient(rgba(46,46,46,0.7), rgba(46,46,46,0.7)),
+                      url('<?php echo esc_url($project['featured_image_url']); ?>');
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    "
+                  >
                     <p>asdasd</p>
                   </div>
-                </article>
-              </li>
-              <li>
-                <article>
-                  <h1>asdasd</h1>
-                  <div>
-                    <p>asdasd</p>
-                  </div>
-                </article>
-              </li>
-              <li>
-                <article>
-                  <h1>asdasd</h1>
-                  <div>
-                    <p>asdasd</p>
-                  </div>
-                </article>
-              </li>
+                </li>
+                <?php endforeach; ?>
               </ul>
             </article>
             <article class="eabcdev-home-contact">
-
             </article>
           </section>
         </div>
